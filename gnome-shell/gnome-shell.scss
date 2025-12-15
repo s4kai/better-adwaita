@@ -1,0 +1,117 @@
+$stage-color: #ffffff;
+$accent-color: #3584e4;
+$bg-dark: rgba(39, 39, 39, 0.904);
+$bg-hover: rgba(31, 30, 30, 0.918);
+$bg-insensitive: rgba(80, 79, 79, 0.521);
+$text-white: #ffffff;
+$border-subtle: rgba(255, 255, 255, 0.1);
+$weekend-color: rgba(220, 53, 69, 0.8);
+$border-radius: 18px;
+$padding-base: 8px 16px;
+
+@mixin translucent-bg($opacity: 0.904) {
+  background-color: rgba(39, 39, 39, $opacity);
+  border-radius: $border-radius;
+  border: 1px solid $border-subtle;
+}
+
+stage {
+  color: $stage-color;
+}
+
+.popup-menu .popup-menu-content {
+  @include translucent-bg();
+}
+
+.quick-toggle,
+.login-dialog .login-dialog-button,
+.screenshot-ui-show-pointer-button,
+.message .message-header .message-expand-button,
+.message .message-header .message-close-button,
+.message-notification-group .message-collapse-button,
+.calendar .calendar-month-header .pager-button,
+.button {
+  border-radius: $border-radius;
+  padding: $padding-base;
+  border: none;
+  transition: background-color 0.3s ease;
+  
+  &:hover {
+    background-color: $bg-hover;
+  }
+  
+  &:focus {
+    outline: 2px solid rgba(255, 255, 255, 0.5);
+  }
+  
+  &:active,
+  &:selected {
+    background-color: color-mix(in srgb, $accent-color 80%, transparent);
+  }
+  
+  &:checked {
+    background-color: color-mix(in srgb, $accent-color 90%, transparent);
+  }
+  
+  &:insensitive {
+    background-color: $bg-insensitive;
+    opacity: 0.6;
+  }
+}
+
+.calendar-day {
+  background: none;
+  
+  &:selected,
+  &:active {
+    border-radius: $border-radius;
+    background-color: color-mix(in srgb, $accent-color 80%, transparent);
+  }
+  
+  &.calendar-today {
+    color: $text-white;
+  }
+}
+
+.calendar {
+  .calendar-month-header .pager-button {
+    background: transparent;
+    border: none;
+  }
+  
+  .calendar-month-label,
+  .calendar-day-base {
+    color: $text-white;
+    background: transparent;
+    
+    &:hover {
+      background-color: $bg-hover;
+    }
+  }
+  
+  .calendar-day-base.calendar-day-heading.calendar-day-weekend {
+    color: $weekend-color;
+  }
+}
+
+.calendar-week-header {
+  background: transparent;
+}
+
+.datemenu-today-button,
+.world-clocks-header,
+.events-section-title {
+  color: $text-white;
+}
+
+.events-button,
+.world-clocks-button,
+.weather-button {
+  @include translucent-bg(0.952);
+  color: $text-white;
+}
+
+.message,
+.message-notification {
+  @include translucent-bg(0.959);
+}

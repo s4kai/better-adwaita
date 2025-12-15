@@ -1,0 +1,137 @@
+stage {
+  color: #ffffff;
+}
+
+.popup-menu .popup-menu-content {
+  background-color: rgba(39, 39, 39, 0.904);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.quick-toggle,
+.login-dialog .login-dialog-button,
+.screenshot-ui-show-pointer-button,
+.message .message-header .message-expand-button,
+.message .message-header .message-close-button,
+.message-notification-group .message-collapse-button,
+.calendar .calendar-month-header .pager-button,
+.button {
+  border-radius: 18px;
+  padding: 8px 16px;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+.quick-toggle:hover,
+.login-dialog .login-dialog-button:hover,
+.screenshot-ui-show-pointer-button:hover,
+.message .message-header .message-expand-button:hover,
+.message .message-header .message-close-button:hover,
+.message-notification-group .message-collapse-button:hover,
+.calendar .calendar-month-header .pager-button:hover,
+.button:hover {
+  background-color: rgba(31, 30, 30, 0.918);
+}
+.quick-toggle:focus,
+.login-dialog .login-dialog-button:focus,
+.screenshot-ui-show-pointer-button:focus,
+.message .message-header .message-expand-button:focus,
+.message .message-header .message-close-button:focus,
+.message-notification-group .message-collapse-button:focus,
+.calendar .calendar-month-header .pager-button:focus,
+.button:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.5);
+}
+.quick-toggle:active, .quick-toggle:selected,
+.login-dialog .login-dialog-button:active,
+.login-dialog .login-dialog-button:selected,
+.screenshot-ui-show-pointer-button:active,
+.screenshot-ui-show-pointer-button:selected,
+.message .message-header .message-expand-button:active,
+.message .message-header .message-expand-button:selected,
+.message .message-header .message-close-button:active,
+.message .message-header .message-close-button:selected,
+.message-notification-group .message-collapse-button:active,
+.message-notification-group .message-collapse-button:selected,
+.calendar .calendar-month-header .pager-button:active,
+.calendar .calendar-month-header .pager-button:selected,
+.button:active,
+.button:selected {
+  background-color: color-mix(in srgb, #3584e4 80%, transparent);
+}
+.quick-toggle:checked,
+.login-dialog .login-dialog-button:checked,
+.screenshot-ui-show-pointer-button:checked,
+.message .message-header .message-expand-button:checked,
+.message .message-header .message-close-button:checked,
+.message-notification-group .message-collapse-button:checked,
+.calendar .calendar-month-header .pager-button:checked,
+.button:checked {
+  background-color: color-mix(in srgb, #3584e4 90%, transparent);
+}
+.quick-toggle:insensitive,
+.login-dialog .login-dialog-button:insensitive,
+.screenshot-ui-show-pointer-button:insensitive,
+.message .message-header .message-expand-button:insensitive,
+.message .message-header .message-close-button:insensitive,
+.message-notification-group .message-collapse-button:insensitive,
+.calendar .calendar-month-header .pager-button:insensitive,
+.button:insensitive {
+  background-color: rgba(80, 79, 79, 0.521);
+  opacity: 0.6;
+}
+
+.calendar-day {
+  background: none;
+}
+.calendar-day:selected, .calendar-day:active {
+  border-radius: 18px;
+  background-color: color-mix(in srgb, #3584e4 80%, transparent);
+}
+.calendar-day.calendar-today {
+  color: #ffffff;
+}
+
+.calendar .calendar-month-header .pager-button {
+  background: transparent;
+  border: none;
+}
+.calendar .calendar-month-label,
+.calendar .calendar-day-base {
+  color: #ffffff;
+  background: transparent;
+}
+.calendar .calendar-month-label:hover,
+.calendar .calendar-day-base:hover {
+  background-color: rgba(31, 30, 30, 0.918);
+}
+.calendar .calendar-day-base.calendar-day-heading.calendar-day-weekend {
+  color: rgba(220, 53, 69, 0.8);
+}
+
+.calendar-week-header {
+  background: transparent;
+}
+
+.datemenu-today-button,
+.world-clocks-header,
+.events-section-title {
+  color: #ffffff;
+}
+
+.events-button,
+.world-clocks-button,
+.weather-button {
+  background-color: rgba(39, 39, 39, 0.952);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.message,
+.message-notification {
+  background-color: rgba(39, 39, 39, 0.959);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/*# sourceMappingURL=gnome-shell.css.map */
